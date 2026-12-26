@@ -63,7 +63,7 @@ coverage = { version = "7.18.0", extras = ["toml"] }
 hypothesis = "6.177.1"
 ty = "1.5.0"
 pre-commit-hooks = "6.0.0"
-prek = "0.6.1"
+prek = "0.6.2"
 pylint = "4.2.0"
 pytest = "9.2.0"
 pytest-asyncio = "1.5.0"
