@@ -483,14 +483,14 @@ markers = {main = "extra == \"cli\""}
 
 [[package]]
 name = "modbus-connection"
-version = "4.12.8"
+version = "4.12.9"
 description = "A small, backend-neutral Modbus connection abstraction (pymodbus / tmodbus)."
 optional = false
 python-versions = ">=3.12"
 groups = ["main"]
 files = [
-    {file = "modbus_connection-4.12.8-py3-none-any.whl", hash = "sha256:40fa4b71dc311f77c9f3a3bdcdf79d050508f4e9de495dbc336ae49c73ad6391"},
-    {file = "modbus_connection-4.12.8.tar.gz", hash = "sha256:f85988a409d8fbd7d1ff89db9eddab5b443ce456a4e0838291dff0bdfcca2b1c"},
+    {file = "modbus_connection-4.12.9-py3-none-any.whl", hash = "sha256:0e2506ae5928cee36880208e8227774109728cef14f295957c67c342657bde9a"},
+    {file = "modbus_connection-4.12.9.tar.gz", hash = "sha256:0084b8a096c1989e4d5708a410c9bdb774b8658207fc5d330bf4f68aa427c7a1"},
 ]
 
 [package.dependencies]
